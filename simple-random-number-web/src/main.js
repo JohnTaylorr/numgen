@@ -3,7 +3,7 @@ const generateRandomNumber = (min, max) => {
 };
 
 document.addEventListener('DOMContentLoaded', () => {
-    const form = document.getElementById('number-range-form');
+    const form = document.getElementById('numberRangeForm'); // ←IDを修正
     const resultDiv = document.getElementById('result');
 
     form.addEventListener('submit', (event) => {
